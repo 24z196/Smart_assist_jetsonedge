@@ -1,0 +1,20 @@
+# Jetson Edge Device Requirements
+# Install with: pip install -r requirements.txt
+
+# Core dependencies
+opencv-python==4.8.1.78        # Camera capture and image processing
+numpy==1.24.3                   # Numerical computing
+
+# Audio and Speech Processing
+openai-whisper==20231117       # Speech-to-text (base model ~141MB)
+edge-tts==6.1.10               # Text-to-speech neural voices
+
+# Communication
+requests==2.31.0               # HTTP client for server communication
+
+# Optional GPU acceleration for Jetson
+# torch==2.0.0+cu118            # PyTorch with CUDA support (if using GPU)
+# torchvision==0.15.0+cu118     # For YOLO or other vision models (if needed)
+
+# Development/Debugging (optional)
+python-dotenv==1.0.0           # Environment variable management
